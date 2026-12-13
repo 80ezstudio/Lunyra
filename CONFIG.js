@@ -1,5 +1,5 @@
 /**
- * Public Lunyra asset and contact references, checked on 30 September 2026.
+ * Public Lunyra asset and contact references, checked on 13 December 2026.
  * The rating badge reads this file. Static HTML metadata must be updated too.
  */
 
@@ -37,10 +37,10 @@ window.LUNYRA_CONFIG = {
   // ── SCREENSHOTS ───────────────────────────────────
   // Existing app screenshots.
   SCREENSHOTS: {
-    home:       'assets/screenshot-home.png',
-    soundscape: 'assets/screenshot-soundscape.png',
-    ambient:   'assets/screenshot-ambient.png',
-    breathing: 'assets/screenshot-breathing.png',
-    home2:     'assets/screenshot-home-2.png',
+    home:       'assets/v2/01-chalet.webp',
+    soundscape: 'assets/v2/06-sounds.webp',
+    ambient:   'assets/v2/02-tide.webp',
+    breathing: 'assets/v2/03-breathe.webp',
+    home2:     'assets/v2/04-canopy.webp',
   }
 };

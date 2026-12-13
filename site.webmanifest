@@ -1,7 +1,7 @@
 {
   "name": "Lunyra",
   "short_name": "Lunyra",
-  "description": "Lunyra's product website: offline sounds and living nightscapes for Android.",
+  "description": "Three interactive rooms, 29 offline tracks and guided breathing for Android.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
